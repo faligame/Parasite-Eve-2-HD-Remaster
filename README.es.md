@@ -129,8 +129,8 @@ Modo 16:9 opcional: la escena ocupa toda la pantalla y el HUD, los cuadros de te
 - **Panorámico 16:9** (opcional): la escena 4:3 se amplía hasta llenar la pantalla, recortando un poco arriba y
   abajo, y cada cámara tiene su propio encuadre para que no se corten cabezas ni pies. El HUD, los cuadros de texto,
   el menú de pausa y la pantalla de examinar objetos conservan su sitio y tamaño 4:3, y los 60 FPS siguen
-  funcionando. La pantalla de título se queda en 4:3 y la demo ocupa toda la pantalla con su logotipo en la esquina.
-  El modo 4:3 queda intacto.
+  funcionando. La pantalla de título y el mapa se quedan en 4:3, la demo ocupa toda la pantalla con su logotipo en la
+  esquina y las cinemáticas a pantalla completa también llenan la pantalla 16:9. El modo 4:3 queda intacto.
 - **Un solo lanzador**: basta con abrir `pe2.exe`. El idioma elegido decide qué motor se ejecuta, así que el menú de
   opciones siempre corresponde al juego que estás jugando.
 
@@ -232,7 +232,8 @@ Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene
   carácter equivocado. La fuente japonesa de menús, tienda y objetos también está remasterizada.
 - **Cinemáticas en alta resolución**: cada fotograma de los FMV se reconoce mientras el juego lo decodifica y se
   sustituye por su versión en alta resolución (por ejemplo, reescalada con IA), así que los vídeos conservan el audio y
-  el ritmo del propio juego y nunca se desincronizan. Los vídeos originales siguen disponibles desde el menú de opciones.
+  el ritmo del propio juego y nunca se desincronizan. Las partes animadas de algunos fondos (escaleras mecánicas, la
+  fuente, carteles) se sustituyen igual. Los vídeos originales siguen disponibles desde el menú de opciones.
 - **Compatible con packs de texturas de DuckStation**: los reemplazos `texpage-*` y `vram-write-*` funcionan tal cual.
 - **Pensado para quien hace texturas**: los reemplazos se llaman como los ficheros del propio juego (fondos
   `bs_N.png`, imágenes `pe2img_N.png`), el pack **se recarga con el juego abierto** (guardas un PNG y lo ves al
@@ -295,6 +296,25 @@ Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene
 ---
 
 ## Novedades
+
+**15-11-2026 — Más fluido con programas de directo, caras en HD y una tanda de arreglos de los directos**
+- **Rendimiento más fluido**, también al emitir o grabar: el renderizador Vulkan ya no espera a la gráfica en cada
+  fotograma, el control del ritmo ya no ocupa un núcleo del procesador, las texturas HD se descomprimen en segundo
+  plano, las pasadas de dibujo se comparten entre lotes y más código del juego se ejecuta de forma nativa en vez de
+  interpretado. Los vídeos a pantalla completa ya no copian cada fotograma dos veces y el audio tiene más margen.
+- **Cinemáticas HD**: se acabó el parpadeo adelante y atrás en los tramos con fotogramas repetidos y, en panorámico,
+  los vídeos también llenan la pantalla 16:9.
+- **Caras en HD**: Aya y Kyle conservan la cara HD durante y después de los diálogos, y el parpadeo de Aya tiene sus
+  propios fotogramas HD. La textura entera de Kyle (cara, brazos y ropa) ya está en HD.
+- **Modelos**: los ojos brillantes de los monstruos ya no se cortan ni parpadean, y desaparecen los pinchos negros que
+  salían en los monstruos al transformarse o al aparecer y desaparecer con un fundido.
+- **Panorámico**: el mapa (SELECT) se queda en 4:3 como el menú de pausa, la barra de vida del compañero (Kyle) se
+  queda en su esquina 4:3 y el texto de las pantallas de carga ya no sale partido.
+- **Pack HD**: las texturas HD aparecen al momento al entrar en una sala, cerrar el mapa ya no deja piezas en SD, los
+  monitores de vigilancia conservan su gris original, más carteles con el nombre de quien habla están en HD, y se han
+  añadido o rehecho varios fondos y texturas.
+- Los atajos de los potenciadores (SELECT + botones) también funcionan cuando la ventana del juego no tiene el foco.
+- **Guardar en cualquier sitio** quedó probado y confirmado en directo.
 
 **15-10-2026 — Vulkan, DLSS y FSR, un menú del Remaster nuevo y botones según el mando**
 - **Renderizador Vulkan**, ahora el de por defecto, con todas las mejoras del proyecto: pack HD, panorámico, 60 FPS,

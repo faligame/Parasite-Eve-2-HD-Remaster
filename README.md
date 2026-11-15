@@ -126,8 +126,9 @@ Optional 16:9 mode: the scene fills the whole screen while the HUD, text boxes a
 - **FXAA antialiasing** on the game image, leaving text, menus and videos crisp.
 - **Widescreen 16:9** (optional): the 4:3 scene is enlarged to fill the screen, trimming a little at the top and
   bottom, and every camera has its own framing so heads and feet stay in view. The HUD, text boxes, the pause menu and
-  item examination keep their original 4:3 place and size, and 60 FPS keeps working. The title screen stays in 4:3,
-  and the attract demo fills the screen with its logo moved to the corner. The 4:3 mode is untouched.
+  item examination keep their original 4:3 place and size, and 60 FPS keeps working. The title screen and the map
+  stay in 4:3, the attract demo fills the screen with its logo moved to the corner, and full-screen cinematics fill
+  the 16:9 screen as well. The 4:3 mode is untouched.
 - **A single launcher**: just open `pe2.exe`. The language you chose decides which engine runs, so the options menu
   always matches the game you are playing.
 
@@ -223,7 +224,8 @@ Also available: **SELECT + △** keeps your BP at the maximum and **SELECT + ○
   reaches the screen. The Japanese menu, shop and item font is remastered too.
 - **High resolution cinematics**: every FMV frame is recognized as the game decodes it and replaced by its high
   resolution version (for example, upscaled with AI), so the videos keep the game's own audio and timing and can never
-  go out of sync. The original videos are still available from the options menu.
+  go out of sync. The animated parts of some backgrounds (escalators, the fountain, signs) are replaced the same way.
+  The original videos are still available from the options menu.
 - **Compatible with DuckStation texture packs**: existing `texpage-*` and `vram-write-*` replacements work as-is.
 - **Made for texture artists**: replacements are named after the game's own files (`bs_N.png` backgrounds,
   `pe2img_N.png` images), the pack **reloads while the game is running** (save a PNG and see it in-game instantly),
@@ -286,6 +288,25 @@ Also available: **SELECT + △** keeps your BP at the maximum and **SELECT + ○
 ---
 
 ## News
+
+**2026-11-15 — Smoother with streaming software, HD faces and a round of fixes from the live streams**
+- **Smoother performance**, also while streaming or recording: the Vulkan renderer no longer waits for the graphics
+  card every frame, the frame pacer no longer burns a CPU core, HD textures are decoded in the background, render
+  passes are shared between batches, and more of the game's code now runs natively instead of being interpreted.
+  Full-screen videos no longer copy every frame twice, and the audio has a larger safety margin.
+- **HD cinematics**: no more back-and-forth flicker on stretches with repeated frames, and in widescreen the videos now
+  fill the 16:9 screen too.
+- **HD faces**: Aya and Kyle keep their HD faces during and after dialogues, and Aya's blink now has its own HD
+  frames. Kyle's whole texture (face, arms and clothes) is now in HD.
+- **Models**: glowing eyes of the monsters no longer get cut or flicker, and the black spikes that appeared on monsters
+  transforming or fading in and out are gone.
+- **Widescreen**: the map (SELECT) stays in 4:3 like the pause menu, the companion's health bar (Kyle) stays in its 4:3
+  corner, and the loading screen text is no longer split.
+- **HD pack**: HD textures appear right away when entering a room, closing the map no longer leaves SD pieces in the
+  room, surveillance monitors keep their original grey, more speaker name tags are in HD, and several backgrounds and
+  textures were added or redone.
+- The booster shortcuts (SELECT + face buttons) now also work when the game window is not focused.
+- **Save anywhere** was tested and confirmed live on stream.
 
 **2026-10-15 — Vulkan, DLSS and FSR, a new Remaster menu and controller prompts**
 - **Vulkan renderer**, now the default, with every enhancement of the project: HD pack, widescreen, 60 FPS, HD text
