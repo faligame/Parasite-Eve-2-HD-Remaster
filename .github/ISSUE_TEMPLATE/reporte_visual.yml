@@ -1,0 +1,34 @@
+name: "Visual problem / Fallo visual"
+description: "Something looks wrong: a background, a texture, flicker, text... / Algo se ve mal: un fondo, una textura, parpadeos, letras..."
+title: "[Visual] "
+labels: ["visual"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **EN:** In the game press **F8** (keyboard) or **L1 + R1 + SELECT** (gamepad) at the moment you see the problem. The game saves `captura.png` and `info.txt` in `logs/reportes/<date>/`; press it again within 10 seconds to open that folder and this page. Drag `captura.png` into the box below and paste `info.txt` (it says the room and camera, so we can go straight there).
+        **ES:** En el juego pulsa **F8** (teclado) o **L1 + R1 + SELECT** (mando) en el momento en que veas el fallo. El juego guarda `captura.png` e `info.txt` en `logs/reportes/<fecha>/`; vuelve a pulsarlo antes de 10 segundos para abrir esa carpeta y esta página. Arrastra `captura.png` al cuadro de abajo y pega `info.txt` (dice la sala y la cámara, para ir directos).
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: "What looks wrong? / ¿Qué se ve mal?"
+      description: "Drag captura.png here. / Arrastra aquí captura.png."
+    validations:
+      required: true
+  - type: textarea
+    id: info
+    attributes:
+      label: "info.txt"
+      description: "Paste the file from logs/reportes/<date>/. / Pega el fichero de logs/reportes/<fecha>/."
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: modo
+    attributes:
+      label: "Does it also happen in ORIGINAL mode? / ¿Pasa también en modo ORIGINAL?"
+      description: "Title screen: Options → GRAPHICS → Mode. / Pantalla de título: Opciones → GRÁFICOS → Modo."
+      options:
+        - "I don't know / No lo sé"
+        - "No, only in HD / No, solo en HD"
+        - "Yes, also in ORIGINAL / Sí, también en ORIGINAL"

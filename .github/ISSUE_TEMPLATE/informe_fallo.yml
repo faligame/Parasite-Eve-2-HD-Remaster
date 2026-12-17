@@ -1,0 +1,38 @@
+name: "Crash or freeze / Cierre o cuelgue"
+description: "The game closed or froze. / El juego se cerró o se quedó colgado."
+title: "[Crash] "
+labels: ["crash"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **EN:** When the game crashes it saves a report in `logs/fallo_<date>.txt` (next to the game) and offers to open this page. Paste the report below or drag the file into the box. Nothing is sent automatically, and the report contains no personal data (your user name is replaced with `%USERPROFILE%`).
+        **ES:** Cuando el juego se cierra guarda un informe en `logs/fallo_<fecha>.txt` (junto al juego) y ofrece abrir esta página. Pega el informe abajo o arrastra el fichero al cuadro. No se envía nada automáticamente y el informe no lleva datos personales (tu nombre de usuario se cambia por `%USERPROFILE%`).
+  - type: textarea
+    id: informe
+    attributes:
+      label: "Report / Informe (logs/fallo_*.txt)"
+      description: "Paste the whole file or drag it here. / Pega el fichero entero o arrástralo aquí."
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: que_hacias
+    attributes:
+      label: "What were you doing? / ¿Qué estabas haciendo?"
+      placeholder: "e.g. opening a door in the Shelter, during a video... / p. ej. abriendo una puerta en el refugio, durante un vídeo..."
+    validations:
+      required: true
+  - type: dropdown
+    id: repetible
+    attributes:
+      label: "Does it happen again? / ¿Se repite?"
+      options:
+        - "Every time / Siempre"
+        - "Sometimes / A veces"
+        - "Only once / Solo una vez"
+  - type: input
+    id: plataforma
+    attributes:
+      label: "Platform / Plataforma"
+      placeholder: "Windows 11, Steam Deck, Linux..."
