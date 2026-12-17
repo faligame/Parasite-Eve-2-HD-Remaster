@@ -5,7 +5,7 @@
   "system": "PS1",
   "type": "recomp",
   "project": "Parasite Eve II HD Remaster",
-  "status": "in-progress",
-  "targets": ["Windows", "Linux", "Steam Deck"],
+  "status": "released",
+  "targets": ["Windows", "Linux", "Steam Deck", "macOS"],
   "toolchain": "psxrecomp"
 }
