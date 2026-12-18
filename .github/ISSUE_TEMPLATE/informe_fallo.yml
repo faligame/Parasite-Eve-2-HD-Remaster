@@ -6,13 +6,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        **EN:** When the game crashes it saves a report in `logs/fallo_<date>.txt` (next to the game) and offers to open this page. Paste the report below or drag the file into the box. Nothing is sent automatically, and the report contains no personal data (your user name is replaced with `%USERPROFILE%`).
-        **ES:** Cuando el juego se cierra guarda un informe en `logs/fallo_<fecha>.txt` (junto al juego) y ofrece abrir esta página. Pega el informe abajo o arrastra el fichero al cuadro. No se envía nada automáticamente y el informe no lleva datos personales (tu nombre de usuario se cambia por `%USERPROFILE%`).
+        **EN:** When the game crashes it saves a report in `logs/fallo_<date>.txt` (next to the game) and offers to open this page with a summary already filled in. Please also drag the whole file into the box «What were you doing?» (the report box only takes pasted text). Nothing is sent automatically, and the report contains no personal data (your user name is replaced with `%USERPROFILE%`).
+        **ES:** Cuando el juego se cierra guarda un informe en `logs/fallo_<fecha>.txt` (junto al juego) y ofrece abrir esta página con un resumen ya rellenado. Arrastra también el fichero entero al cuadro «¿Qué estabas haciendo?» (el del informe solo admite texto pegado). No se envía nada automáticamente y el informe no lleva datos personales (tu nombre de usuario se cambia por `%USERPROFILE%`).
   - type: textarea
     id: informe
     attributes:
       label: "Report / Informe (logs/fallo_*.txt)"
-      description: "Paste the whole file or drag it here. / Pega el fichero entero o arrástralo aquí."
+      description: "The game fills in a summary; you can paste the whole file here. / El juego rellena un resumen; puedes pegar aquí el fichero entero."
       render: text
     validations:
       required: true
