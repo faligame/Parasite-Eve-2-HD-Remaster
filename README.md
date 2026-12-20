@@ -7,18 +7,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-in%20development-2ee6d2?style=for-the-badge" alt="Status: in development">
-  <img src="https://img.shields.io/badge/platform-Windows-1f6feb?style=for-the-badge" alt="Platform: Windows">
+  <img src="https://img.shields.io/badge/status-beta%200.1.1-2ee6d2?style=for-the-badge" alt="Status: beta 0.1.1">
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%2F%20Steam%20Deck-1f6feb?style=for-the-badge" alt="Platform: Windows, Linux and Steam Deck">
   <img src="https://img.shields.io/badge/fan%20project-non%20commercial-555?style=for-the-badge" alt="Fan project, non commercial">
 </p>
 
 <p align="center">
   <a href="README.es.md">🇪🇸 Leer en español</a>
-</p>
-
-<p align="center">
-  <a href="https://streamable.com/nypzbk"><img src="media/video_thumbnail.jpg" alt="Watch the gameplay video" width="640"></a><br>
-  <a href="https://streamable.com/nypzbk"><b>▶ Watch the gameplay video (8 min)</b></a>
 </p>
 
 ---
@@ -38,23 +33,33 @@ builds or any game data.
 
 ---
 
-## Screenshots
+## Screenshots (version 0.1.1)
 
 <table>
   <tr>
-    <td><img src="media/screenshots/01_title_screen.png" alt="Title screen"></td>
-    <td><img src="media/screenshots/02_akropolis.png" alt="Akropolis Tower"></td>
-    <td><img src="media/screenshots/03_mist_shooting_gallery.png" alt="MIST shooting gallery"></td>
+    <td><img src="media/screenshots/v011/09_hd_akropolis_lobby.jpg" alt="Akropolis lobby"></td>
+    <td><img src="media/screenshots/v011/11_hd_pierce_douglas.jpg" alt="Pierce and Douglas at the garage"></td>
+    <td><img src="media/screenshots/v011/12_hd_shelter_e49.jpg" alt="Shelter, sector E49"></td>
   </tr>
   <tr>
-    <td><img src="media/screenshots/04_dryfield.png" alt="Dryfield"></td>
-    <td><img src="media/screenshots/05_shelter.png" alt="Shelter"></td>
-    <td><img src="media/screenshots/06_neo_ark.png" alt="Neo Ark"></td>
+    <td><img src="media/screenshots/v011/13_hd_cafeteria_stranger.jpg" alt="Cafeteria with the Odd Stranger"></td>
+    <td><img src="media/screenshots/v011/14_hd_dryfield_junkyard.jpg" alt="Dryfield junkyard"></td>
+    <td><img src="media/screenshots/v011/15_hd_shelter_depot.jpg" alt="Shelter depot"></td>
+  </tr>
+</table>
+
+## New in 0.1.1: before and after
+
+<p align="center">Left 0.1.0, right 0.1.1.</p>
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="media/comparisons/v011/01_bridge_door_before_after.jpg" alt="Akropolis bridge door"><br><b>Akropolis bridge door</b></td>
+    <td align="center" width="50%"><img src="media/comparisons/v011/08_inventory_items_before_after.jpg" alt="All 121 inventory items, redone"><br><b>All 121 inventory items, redone</b></td>
   </tr>
   <tr>
-    <td><img src="media/screenshots/07_combat_hud.png" alt="Combat and HUD"></td>
-    <td><img src="media/screenshots/08_menu_inventory.png" alt="Menu and inventory"></td>
-    <td><img src="media/screenshots/09_character_closeup.png" alt="Aya close-up"></td>
+    <td align="center" width="50%"><img src="media/comparisons/v011/05_kyle_face_before_after.jpg" alt="Kyle's face, no more seam"><br><b>Kyle's face, no more seam</b></td>
+    <td align="center" width="50%"><img src="media/comparisons/v011/03_stranger_texture_before_after.jpg" alt="Stranger eyes, no more boxes"><br><b>Stranger eyes, no more boxes</b></td>
   </tr>
 </table>
 
