@@ -142,8 +142,8 @@ goes to the corners of the screen or stays in its 4:3 place.
 ### 📦 Installer: your discs, your game
 - **PE2Launcher** installs the game from **your own discs** (USA version, .cue/.bin): they are checked against the
   original discs and copied into the game folder.
-- It downloads the **HD pack**, which is **encrypted and only opens with your discs**. Neither the program nor the pack
-  contain any data from the discs.
+- It downloads the **HD pack**, which is **encrypted and only opens with your discs**. The game itself is not included
+  in the download: it comes from your discs.
 - It also checks for updates (updating keeps your discs and pack), verifies or repairs the install and uninstalls. It
   remembers where you installed the game, also on a Steam Deck SD card.
 

@@ -144,8 +144,8 @@ y el HUD va a las esquinas de la pantalla o se queda en su sitio 4:3.
 ### 📦 Instalador: tus discos, tu juego
 - **PE2Launcher** instala el juego desde **tus propios discos** (versión USA, .cue/.bin): comprueba que son los
   discos originales y los copia a la carpeta del juego.
-- Descarga el **pack HD**, que va **cifrado y solo abre con tus discos**. Ni el programa ni el pack contienen datos
-  de los discos.
+- Descarga el **pack HD**, que va **cifrado y solo abre con tus discos**. La descarga no incluye el juego: sale de
+  tus discos.
 - También busca actualizaciones (al actualizar no vuelve a pedir los discos ni el pack), verifica o repara la
   instalación y desinstala. Recuerda dónde instalaste el juego, también en la tarjeta SD de la Steam Deck.
 
@@ -181,7 +181,7 @@ Inspirados en los potenciadores que Square Enix añadió a las reediciones moder
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="media/icons/speed_x4.png" alt="Velocidad" width="80"><br><b>Velocidad x2, x4 u x8</b><br>Mantén <b>L2</b> (la velocidad se elige en Option → Extras)</td>
+    <td align="center" width="33%"><img src="media/icons/speed_x4.png" alt="Velocidad" width="80"><br><b>Velocidad x2, x4 o x8</b><br>Mantén <b>L2</b> (la velocidad se elige en Option → Extras)</td>
     <td align="center" width="33%"><img src="media/icons/hp_infinite.png" alt="PV infinitos" width="80"><br><b>PV infinitos</b><br><b>L3 + ✕</b></td>
     <td align="center" width="33%"><img src="media/icons/mp_infinite.png" alt="PM infinitos" width="80"><br><b>PM infinitos</b><br><b>L3 + □</b></td>
   </tr>
