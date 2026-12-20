@@ -22,12 +22,15 @@
 
 **Parasite Eve II HD Remaster** trae el clásico survival horror de Square del año 2000 a los PC actuales.
 
-Es una **versión nativa de PC** del juego, lo que permite mejorarlo desde dentro: modelos 3D nítidos, geometría estable, fondos
-prerrenderizados en alta resolución y un pack de texturas completamente remasterizado.
+Es una **versión nativa de PC** del juego, lo que permite mejorarlo desde dentro: 3D más nítido, geometría estable, fondos
+prerrenderizados en alta resolución, modelos HD y un pack de texturas completamente remasterizado.
 
-Este repositorio es la **casa pública del proyecto**: novedades, capturas y progreso. No contiene código fuente,
-ejecutables ni datos del juego.
+Este repositorio es la **casa pública del proyecto**: novedades, capturas, versiones y avisos de fallos. No contiene
+código fuente ni datos del juego.
 
+> 🎮 **Beta pública 0.1.1** para Windows y Linux / Steam Deck: descárgala en [Releases](https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/latest).
+> Necesitas tus propios discos originales (versión USA).
+>
 > ⭐ Dale una **estrella** y pulsa 👁️ **Watch** para seguir el desarrollo.
 
 ---
@@ -77,17 +80,18 @@ ejecutables ni datos del juego.
 
 ## Menús dentro del juego
 
-Los dos menús se dibujan con los paneles, marcos, letras y cursor del propio juego, para que parezcan parte del original.
+Las opciones del Remaster se dibujan con los paneles, marcos, letras y cursor del propio juego, para que parezcan parte del original.
 
 <table>
   <tr>
-    <td align="center"><img src="media/screenshots/10_extra_options.png" alt="Menú de opciones del Remaster"><br><b>Opciones del Remaster</b><br>Se abre desde <b>Opciones</b> en el menú principal</td>
+    <td align="center"><img src="media/screenshots/10_extra_options.png" alt="Menú de opciones del Remaster"><br><b>Opciones del Remaster</b><br>Dentro del menú <b>Option</b> del propio juego</td>
   </tr>
 </table>
 
 ## Panorámico
 
-Modo 16:9 opcional: la escena ocupa toda la pantalla y el HUD, los cuadros de texto y los menús se quedan exactamente donde estaban.
+Modo 16:9 opcional: la escena ocupa toda la pantalla, los cuadros de texto y los menús se quedan exactamente donde estaban
+y el HUD va a las esquinas de la pantalla o se queda en su sitio 4:3.
 
 <table>
   <tr>
@@ -111,50 +115,53 @@ Modo 16:9 opcional: la escena ocupa toda la pantalla y el HUD, los cuadros de te
 ## Características
 
 ### 🖥️ Versión nativa para PC
-- **Ejecutable nativo de PC** para Windows y Linux / Steam Deck.
-- **Renderizador Vulkan** por defecto, con todas las mejoras del proyecto (OpenGL sigue disponible).
+- **Juego nativo de PC** para Windows y Linux / Steam Deck, con un único motor para los seis idiomas.
+- **Renderizador Vulkan** (hace falta una tarjeta gráfica con **Vulkan 1.1**; si la tuya no lo tiene, el juego y el
+  lanzador te lo dicen con claridad, en tu idioma).
 - **Alta resolución interna**: la escala 3D va de x1 a **x12** (3840×2880 internos) y la resolución de salida de
   1280×720 a **5120×2880**, con valores preparados para **Steam Deck (1280×800)** y monitores **ultrapanorámicos**.
-- **DLSS 4 / DLAA de NVIDIA** y **FSR 3.1 de AMD**: reconstrucción temporal con antialiasing nativo (DLAA / AA nativo
-  de FSR) o en los modos Calidad, Equilibrado, Rendimiento y Ultra rendimiento. El renderizador les da **vectores de
-  movimiento** reales de cada polígono que se mueve, así que los personajes se ven nítidos y sin estela. FSR funciona
-  en cualquier tarjeta gráfica.
 - **Precisión de geometría**: se acabaron los polígonos que tiemblan y las texturas que se deforman, y un
   recorte de polígonos preciso para que los personajes lejanos no pierdan triángulos.
 - **Buffer de profundidad y tapado de grietas**: los modelos 3D ya no parpadean ni muestran costuras entre sus
   polígonos a alta resolución.
-- **Pantalla completa sin parpadeos**: pantalla completa sin bordes que nunca cambia el modo de vídeo del monitor,
-  tampoco al hacer clic.
-- **Juego a 60 FPS** (experimental): la lógica sigue a sus 30 FPS originales, pero el renderizador compone un
-  fotograma intermedio con cada polígono 3D a medio camino entre dos fotogramas del juego. Personajes y enemigos se
-  mueven a 60 FPS sin retraso añadido; texto, HUD, vídeos y cambios de cámara quedan intactos.
+- **60 FPS** (experimental): la lógica sigue a sus 30 FPS originales, pero cada polígono 3D tiene un fotograma
+  intermedio a medio camino entre dos fotogramas del juego. Personajes y enemigos se mueven a 60 FPS sin retraso
+  añadido; texto, HUD, vídeos y cambios de cámara quedan intactos.
 - **Antialiasing FXAA** sobre la imagen del juego, sin emborronar textos, menús ni vídeos.
 - **Panorámico 16:9** (opcional): la escena 4:3 se amplía hasta llenar la pantalla, recortando un poco arriba y
-  abajo, y cada cámara tiene su propio encuadre para que no se corten cabezas ni pies. El HUD, los cuadros de texto,
-  el menú de pausa y la pantalla de examinar objetos conservan su sitio y tamaño 4:3, y los 60 FPS siguen
-  funcionando. La pantalla de título y el mapa se quedan en 4:3, la demo ocupa toda la pantalla con su logotipo en la
-  esquina y las cinemáticas a pantalla completa también llenan la pantalla 16:9. El modo 4:3 queda intacto.
-- **Un solo lanzador**: basta con abrir `pe2.exe`. El idioma elegido decide qué motor se ejecuta, así que el menú de
-  opciones siempre corresponde al juego que estás jugando.
+  abajo, y cada cámara tiene su propio encuadre para que no se corten cabezas ni pies. Los cuadros de texto, el menú
+  de pausa y la pantalla de examinar objetos conservan su sitio y tamaño 4:3; el HUD va a las esquinas o se queda en
+  4:3, como prefieras. El modo 4:3 queda intacto.
+- **Pantalla completa sin parpadeos**, que nunca cambia el modo de vídeo del monitor.
+- **Contador de FPS** en la esquina superior izquierda (los FPS a los que debe ir y a los que va); se quita en
+  Option → Gráficos.
+- **Cargas rápidas**: las salas y las partidas cargan en una fracción del tiempo, y las pantallas de fecha y lugar se
+  saltan con ✕, ○ o START.
+- **Avisar de fallos desde el juego**: pulsa **F8** (o **L1 + R1 + SELECT**) para pausar y guardar una captura con el
+  sitio exacto del juego, lista para enviarla como issue de GitHub. Si el juego llega a cerrarse, prepara el informe
+  por ti.
 
-### ⚙️ Menú de opciones del Remaster
-- Se abre desde **Opciones** en el menú principal, antes de empezar a jugar.
-- **Rediseñado en tres pestañas**: **Gráficos**, **Mejoras** y **Extras**, con celdas de opciones, selectores ◄ ►
-  y barras.
-- **Modo Original**: el juego tal cual era en PlayStation, con filtro nítido o suave para texturas y vídeos.
-  **Modo HD**: todas las mejoras activadas.
+### 📦 Instalador: tus discos, tu juego
+- **PE2Launcher** instala el juego desde **tus propios discos** (versión USA, .cue/.bin): comprueba que son los
+  discos originales y los copia a la carpeta del juego.
+- Descarga el **pack HD**, que va **cifrado y solo abre con tus discos**. Ni el programa ni el pack contienen datos
+  de los discos.
+- También busca actualizaciones (al actualizar no vuelve a pedir los discos ni el pack), verifica o repara la
+  instalación y desinstala. Recuerda dónde instalaste el juego, también en la tarjeta SD de la Steam Deck.
+
+### ⚙️ Opciones del Remaster
+- Dentro del menú **Option** del propio juego, en tres pestañas: **Gráficos**, **Mejoras** y **Extras**, dibujadas
+  con los paneles, marcos y cursor del juego y traducidas a seis idiomas.
+- **Modo Original**: el juego tal cual era en PlayStation, con filtro nítido o suave para texturas y vídeos y
+  scanlines opcionales. **Modo HD**: todas las mejoras activadas.
 - **Gráficos**: idioma, modo, resolución (15 valores, de 720p a 5K), escala 3D (de x1 a x12, con el tamaño interno),
-  pantalla completa, antialiasing (FXAA), reconstrucción (AA nativo, Calidad, Equilibrado, Rendimiento, Ultra) y
-  reescalador (DLSS o FSR 3.1; se saltan los que tu gráfica no puede usar). Al elegir una resolución o un modo de
-  reconstrucción, la escala 3D recomendada se pone sola.
-- **Mejoras**: texturas HD, vídeos HD, 60 FPS y panorámico.
-- **Extras**: todos los modos de juego desbloqueados desde el principio, configuración del teclado y guardar partida.
-- **Cargas rápidas** en modo HD: puertas y cambios de cámara cargan en una fracción del tiempo, con la música y las
-  cinemáticas sincronizadas, y las **pantallas "Now Loading" duran unos 3 segundos en vez de 8**.
-- Si un cambio necesita reiniciar, el juego **lo guarda y se reinicia solo**.
-- **Dibujado en seis idiomas**: el menú se traduce al vuelo mientras eliges el idioma. Su tipografía se genera a
-  partir de las fuentes Teko, Rajdhani, Barlow y Noto Sans JP, con los botones de PlayStation a color, y cada
-  acción tiene su propio sonido.
+  pantalla completa, FXAA y el contador de FPS.
+- **Mejoras**: texturas HD, vídeos HD, 60 FPS, panorámico y posición del HUD, la barra de vida de los enemigos y las
+  opciones del modo moderno (rueda de Energía Parásita y menú de objetos sin pausa, resultados rápidos del combate).
+- **Extras**: todos los modos de juego desde el principio (Replay, Bounty, Scavenger y Nightmare), trucos, velocidad
+  con L2, guardar en cualquier sitio, configurar teclado y guardar partida.
+- Las opciones que se pueden aplicar al vuelo se aplican al momento; si un cambio necesita reiniciar, el juego **lo
+  guarda y se reinicia solo**.
 
 ### 🎮 Controles modernos
 - **Stick izquierdo: controles modernos.** Aya anda hacia donde empujas, respecto a la cámara, como en el remake
@@ -162,85 +169,66 @@ Modo 16:9 opcional: la escena ocupa toda la pantalla y el HUD, los cuadros de te
   mantiene la dirección hasta que muevas el stick, así que nunca se da la vuelta en un cambio de escena.
 - **Cruceta: controles clásicos de tanque**, intactos. Los dos funcionan a la vez, sin nada que configurar.
 - **También en combate**: con el arma lista, el stick mueve a Aya al instante; al soltarlo, el autoapuntado del
-  propio juego la vuelve a girar hacia el objetivo fijado, lista para disparar. Empezar a andar, correr o bajar el
-  arma ya no espera a los fundidos largos de animación.
-- **Estable entre cambios de cámara**: si mantienes el stick a través de varios cambios de plano, Aya sigue andando
-  en la misma dirección, sin ir y volver entre dos cámaras.
-- **Botones según tu mando**: los menús y la pantalla de configurar botones muestran los iconos del último
-  dispositivo que has usado, por posición física: **PlayStation, Xbox, Nintendo Switch, Steam Deck o teclado**, en HD.
-- **Configuración del teclado** desde el menú del Remaster, con las teclas asignadas a la vista en los menús del
-  propio juego.
+  propio juego la vuelve a girar hacia el objetivo fijado, lista para disparar.
+- **Tu mando, tus botones**: el juego sigue al último mando que uses, y los menús muestran sus iconos por posición
+  física: **PlayStation, Xbox, Nintendo Switch, Steam Deck o teclado**, en HD.
+- **Configurar teclado** dentro del juego, con un **esquema moderno** (WASD para moverse respecto a la cámara, clic
+  derecho para apuntar, clic izquierdo para disparar).
 
-### ⚡ Potenciadores
-Inspirados en los potenciadores de comodidad que Square Enix añadió a las reediciones modernas de clásicos como
-**FINAL FANTASY VII**. Se activan en cualquier momento con el mando y cada potenciador activo queda en pantalla como un
-icono en la esquina superior derecha.
+### ⚡ Velocidad y trucos
+Inspirados en los potenciadores que Square Enix añadió a las reediciones modernas de clásicos como
+**FINAL FANTASY VII**. Cada uno activo queda en pantalla como un icono en la esquina superior derecha.
 
 <table>
   <tr>
-    <td align="center" width="33%"><img src="media/icons/speed_x4.png" alt="Velocidad x4" width="80"><br><b>Velocidad x4</b><br>Mantén <b>L2</b> (o Tab en el teclado)</td>
-    <td align="center" width="33%"><img src="media/icons/hp_infinite.png" alt="PV infinitos" width="80"><br><b>HP infinita</b><br><b>SELECT + ✕</b></td>
-    <td align="center" width="33%"><img src="media/icons/mp_infinite.png" alt="PM infinitos" width="80"><br><b>MP infinita</b><br><b>SELECT + □</b></td>
+    <td align="center" width="33%"><img src="media/icons/speed_x4.png" alt="Velocidad" width="80"><br><b>Velocidad x2, x4 u x8</b><br>Mantén <b>L2</b> (la velocidad se elige en Option → Extras)</td>
+    <td align="center" width="33%"><img src="media/icons/hp_infinite.png" alt="PV infinitos" width="80"><br><b>PV infinitos</b><br><b>L3 + ✕</b></td>
+    <td align="center" width="33%"><img src="media/icons/mp_infinite.png" alt="PM infinitos" width="80"><br><b>PM infinitos</b><br><b>L3 + □</b></td>
   </tr>
 </table>
 
-Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene la EXP en 6000 para mejorar a Aya.
+Los trucos están apagados hasta que pongas **Trucos** en Sí, en Option → Extras. Después, **L3 + △** mantiene los BP
+al máximo y **L3 + ○** mantiene la EXP en 6000 para mejorar a Aya; los mismos botones otra vez quitan el truco.
 
 ### 💾 Guardado y disco único
-- **Guardar en cualquier sitio**: **L1 + R1 + START** (o **Guardar partida** en la pestaña Extras) abre la pantalla
-  de guardado del propio juego estés donde estés, fuera de combates y escenas, y la partida te devuelve a ese mismo
-  punto. De momento en los idiomas occidentales; el motor japonés vendrá después.
-- **Un solo disco**: los dos discos se juegan como un único juego. Cuando la historia pasa al disco 2, o continúas
-  desde el título una partida del disco 2, el disco se cambia al instante y la pantalla de cambio de disco no aparece.
+- **Guardar en cualquier sitio**: **L1 + R1 + START** (o la fila **GUARDAR** del menú de START) abre la pantalla de
+  guardado del propio juego estés donde estés, fuera de combates, escenas y salas de jefe, y la partida te devuelve a
+  ese mismo punto. Se puede desactivar en Option → Extras.
+- **99 ranuras de guardado** en vez de tarjetas de memoria, de 15 en 15 (L2 / R2 para cambiar de página). Además, el
+  guardado es más seguro: si el juego se cierra a mitad de guardar, la partida anterior queda intacta, y se guarda una
+  copia de seguridad.
+- **Un solo disco**: los dos discos se juegan como un único juego. Cuando la historia pasa al disco 2, o continúas una
+  partida del disco 2, la pantalla de cambio de disco no aparece.
 - **Salir** en el menú de pausa te devuelve al menú principal, y la pantalla de título tiene la opción **Salir del
   juego**.
 
 ### 🌍 Un solo juego, seis idiomas
-- **Inglés, castellano, francés, alemán, italiano y japonés**, elegidos desde el menú de opciones del Remaster. El juego
-  se reinicia solo en el idioma elegido.
-- Cada idioma usa el **texto oficial de su propia edición de PlayStation**: los diálogos con la tipografía de cada
-  idioma, las fichas de objetos y armas, los mensajes de la tarjeta de memoria y las etiquetas de los menús. Las pocas
-  etiquetas que las localizaciones originales dejaron en inglés también se han traducido, incluidas las de las fichas
-  de armas (RATE, RANGE…) y los nombres de las Energías Parásitas, abreviadas donde el hueco original es pequeño.
-- **Japonés: un segundo motor construido sobre la edición japonesa**, con sus menús, fichas y diálogos nativos.
-  Al elegir japonés se cambia de motor solo; los dos motores comparten la tarjeta de memoria, el pack HD y todas las
-  mejoras.
-- **Texturas HD por idioma**: cualquier imagen del pack puede tener una versión para cada idioma, así que la pantalla
-  de título sale traducida y todas las regiones muestran la misma pantalla de editora antes de la intro.
-- No se modifica nada de los discos: cada idioma es un pequeño paquete generado desde la edición de esa región y
-  aplicado en memoria mientras el juego funciona.
-- Los mensajes en pantalla (guardado, velocidad, modo ventana) salen en una ventana con el estilo del propio juego.
+- **Inglés, castellano, francés, alemán, italiano y japonés**, todos en el mismo juego, elegidos en Option → Gráficos.
+- Cada idioma usa el **texto oficial de su propia edición de PlayStation**: diálogos, fichas de objetos y armas,
+  mensajes de la tarjeta de memoria y etiquetas de los menús. Las pocas etiquetas que las localizaciones originales
+  dejaron en inglés también se han traducido, incluidas las de las fichas de armas (RATE, RANGE…) y los nombres de las
+  Energías Parásitas.
+- **Pantalla de título traducida** y la misma pantalla de editora en todos los idiomas.
+- **En camino**: el contenido propio de la edición japonesa (dibujos de objetos, mapas y voces) desde tus propios
+  discos japoneses, y la música japonesa.
 
 ### 🎨 Remasterización HD
-- **Fondos prerrenderizados en HD** a 1440×1080, incluidos los que se cargan por tiras durante las escenas del juego.
+- **Fondos prerrenderizados en HD** a 1440×1080, incluidos los que se cargan por tiras durante las escenas del juego
+  y las partes animadas de algunos fondos (escaleras mecánicas, la fuente, carteles).
+- **Modelos 3D en HD** de Aya, los personajes y los enemigos, con sus texturas HD.
 - **Los cuadros de texto, las transiciones de puertas, las sacudidas de pantalla y el destello de entrada al combate se
   mantienen en HD.** El juego original congelaba la pantalla a 320×240 en todos esos casos; la remasterización
   conserva la resolución completa.
-- **Capas de primer plano en HD** generadas a partir de los fondos HD, para que los objetos delante de los personajes
-  coincidan con el nuevo arte. Las piezas que son un recorte exacto del fondo se dibujan ahora directamente con el
-  fondo HD, con los bordes limpios.
+- **Capas de primer plano en HD** que casan con los fondos HD, con los bordes limpios.
 - **Texto legible en los fondos**: carteles, pósteres y rótulos que el reescalado había emborronado o inventado se han
   rehecho para que se lean como en el original.
-- **Texturas remasterizadas** de personajes, enemigos, armas, HUD y menús. Los personajes conservan sus texturas HD
-  después de los vídeos y de los efectos de pantalla.
-- **Fuente de los menús en HD**, con sus tres paletas (contorno, letra y núcleo) redibujadas en alta resolución.
-- **Marcos de menú al píxel**: las líneas de cada recuadro quedan alineadas con sus paneles a cualquier resolución.
-- **Letras de los diálogos en HD en los seis idiomas**: cada letra de los cuadros de diálogo y de los carteles con el
-  nombre de quien habla se redibuja en alta resolución, por idioma, y conserva los colores del propio juego (blanco,
-  verde de selección, texto rojo y azul). Los alfabetos latinos usan la tipografía CMU Sans Serif; el japonés usa
-  Noto Sans JP, inclinada como la original.
-- **Texto japonés en HD**: cada kanji se identificó leyendo cada frase en su contexto y se comprobó con la forma de la
-  letra original; los pocos que no se pudieron confirmar conservan un reescalado limpio, así que nunca aparece un
-  carácter equivocado. La fuente japonesa de menús, tienda y objetos también está remasterizada.
-- **Cinemáticas en alta resolución**: cada fotograma de los FMV se reconoce mientras el juego lo decodifica y se
-  sustituye por su versión en alta resolución (por ejemplo, reescalada con IA), así que los vídeos conservan el audio y
-  el ritmo del propio juego y nunca se desincronizan. Las partes animadas de algunos fondos (escaleras mecánicas, la
-  fuente, carteles) se sustituyen igual. Los vídeos originales siguen disponibles desde el menú de opciones.
-- **Compatible con packs de texturas de DuckStation**: los reemplazos `texpage-*` y `vram-write-*` funcionan tal cual.
-- **Pensado para quien hace texturas**: los reemplazos se llaman como los ficheros del propio juego (fondos
-  `bs_N.png`, imágenes `pe2img_N.png`), el pack **se recarga con el juego abierto** (guardas un PNG y lo ves al
-  instante), y una galería en color de todas las imágenes del disco más una herramienta que identifica los volcados de
-  DuckStation llevan la cuenta de lo hecho, lo que está en proceso y lo que falta.
+- **Texturas remasterizadas** de personajes, enemigos, armas, HUD, menús y los 121 objetos del inventario.
+- **Texto en HD en los seis idiomas**: diálogos, carteles de nombre y menús se escriben en alta resolución mientras el
+  juego los dibuja, con la disposición y los colores del propio juego (blanco, verde de selección, texto rojo y azul).
+- **Fuente de los menús en HD** y **marcos de menú al píxel** a cualquier resolución.
+- **Cinemáticas en alta resolución**: cada fotograma de los FMV se sustituye por su versión en alta resolución
+  mientras el juego lo decodifica, así que los vídeos conservan el audio y el ritmo del propio juego y nunca se
+  desincronizan. Los vídeos originales siguen disponibles desde las opciones.
 
 ---
 
@@ -248,55 +236,58 @@ Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene
 
 | Estado | Característica |
 |:---:|---|
-| ✅ | Ejecutable nativo de PC (Windows y Linux / Steam Deck) |
-| ✅ | Renderizado a alta resolución (escala 3D hasta x12, salida hasta 5K) y precisión de geometría |
-| ✅ | **Renderizador Vulkan** por defecto |
-| ✅ | **DLSS 4 / DLAA de NVIDIA** y **FSR 3.1 de AMD**, con vectores de movimiento |
+| ✅ | **Beta pública** para Windows y Linux / Steam Deck (0.1.0 y 0.1.1) |
+| ✅ | **PE2Launcher**: instala desde tus propios discos (comprobados con los originales), descarga el pack HD cifrado y ligado a tus discos, actualiza |
+| ✅ | Un único motor para los seis idiomas |
+| ✅ | **Renderizador Vulkan**, renderizado a alta resolución (escala 3D hasta x12, salida hasta 5K) y precisión de geometría |
 | ✅ | Buffer de profundidad y tapado de grietas (modelos sin parpadeos) |
-| ✅ | Botones de PlayStation, Xbox, Switch, Steam Deck y teclado |
-| ✅ | Menú del Remaster con pestañas Gráficos, Mejoras y Extras |
-| ✅ | **Guardar en cualquier sitio** (L1 + R1 + START o desde el menú) |
-| 🚧 | Versión para Linux y Steam Deck (ya funciona; falta probarla en la consola) |
-| ✅ | Motor de reemplazo de fondos HD |
-| ✅ | Cuadros de texto, pantallas congeladas, sacudidas y destello de combate en HD |
-| ✅ | Motor de reemplazo de texturas HD (por imagen del juego, por paleta, compatible con DuckStation) |
-| ✅ | Capas de primer plano HD automáticas |
-| ✅ | **Letras de los diálogos en HD** en inglés, castellano, francés, alemán, italiano y japonés |
-| ✅ | Menús, tienda y nombres de objetos japoneses en HD |
-| ✅ | **Panorámico 16:9** (opcional), con el HUD y los menús en 4:3 |
-| ✅ | Pantallas "Now Loading" más rápidas (unos 3 s en vez de 8) |
-| ✅ | Un solo lanzador que elige el motor según el idioma |
-| ✅ | Texturas HD por idioma (pantalla de título traducida) |
-| ✅ | Juego a **60 FPS** por interpolación de polígonos (experimental) |
-| ✅ | Recorte de polígonos preciso |
-| ✅ | Antialiasing FXAA |
-| ✅ | **Seis idiomas**: inglés, castellano, francés, alemán, italiano y diálogos en japonés |
-| ✅ | **Motor japonés** con menús nativos (segundo ejecutable, misma carpeta) |
-| ✅ | **Controles modernos** en el stick (respecto a la cámara) junto a los clásicos en la cruceta |
-| ✅ | Menú del Remaster en seis idiomas con tipografía y sonidos nuevos |
-| 🔜 | Instalador que construye el juego desde tus propios discos, para no distribuir nunca datos del juego |
-| ✅ | **Menú de opciones del Remaster** con modos Original y HD |
-| ✅ | **Potenciadores**: velocidad x4, HP y MP infinitas, BP y EXP al máximo |
-| ✅ | **Un solo disco** (sin pantalla de cambio de disco) |
-| ✅ | Cargas rápidas en puertas y cambios de cámara |
-| ✅ | Recarga en caliente del pack HD y texturas con nombres del disco |
-| 🚧 | Completar el pack de fondos HD |
-| 🚧 | Personajes, enemigos y armas remasterizados |
-| 🚧 | HUD, menús e iconos de objetos remasterizados |
-| ✅ | Motor de **cinemáticas en alta resolución** (FMV sustituidos fotograma a fotograma, siempre sincronizados) |
-| 🚧 | Reescalado de todos los FMV a alta resolución |
-| 🔜 | Lanzamiento público |
-
-### Progreso del pack HD
-
-| Recurso | Remasterizados | Total | Progreso |
-|---|---:|---:|---|
-| Fondos prerrenderizados | 1.328 | 1.759 | ![75%](https://img.shields.io/badge/75%25-2ee6d2?style=flat-square) |
-| Imágenes del juego (personajes, HUD, menús, primeros planos) | 864 | 1.453 | ![59%](https://img.shields.io/badge/59%25-2ee6d2?style=flat-square) |
+| ✅ | Opciones del Remaster dentro del menú Option del juego, con modos Original y HD |
+| ✅ | **60 FPS** por interpolación de polígonos (experimental) |
+| ✅ | **Panorámico 16:9** (opcional), con los menús en 4:3 y el HUD en las esquinas o en 4:3 |
+| ✅ | **Controles modernos** en el stick junto a los clásicos en la cruceta |
+| ✅ | Botones de PlayStation, Xbox, Switch, Steam Deck y teclado; configurar teclado dentro del juego |
+| ✅ | **Guardar en cualquier sitio** y 99 ranuras de guardado |
+| ✅ | **Un solo disco** (sin pantalla de cambio de disco) y cargas rápidas |
+| ✅ | Velocidad con L2 (x2, x4, x8) y trucos (PV y PM infinitos, BP y EXP al máximo) |
+| ✅ | Barra de vida de los enemigos y contador de FPS |
+| ✅ | **Seis idiomas**: inglés, castellano, francés, alemán, italiano y japonés |
+| ✅ | Fondos HD, texturas HD, modelos HD y cinemáticas HD |
+| ✅ | Texto en HD en los seis idiomas |
+| ✅ | Avisar de fallos desde el juego (F8) |
+| 🚧 | Más salas a 60 FPS (algunas siguen a 30 FPS) |
+| 🚧 | Pulir el pack HD: texturas pendientes, los ojos de los Golems y algunos modelos provisionales |
+| 🔜 | Contenido japonés desde tus propios discos japoneses (dibujos de objetos, mapas, voces) y música japonesa |
+| 🔜 | Versión de macOS de la 0.1.1 (la 0.1.0 tuvo una experimental) |
 
 ---
 
 ## Novedades
+
+**20-12-2026 — Beta 0.1.1: más fluida, más HD y muchos arreglos**
+- **Más fluida**: en los combates más pesados con modelos HD, cada fotograma baja de unos 19 ms a unos 13 ms. Las
+  salas a 30 FPS (la plaza de Akropolis) ya no dan tirones, y las salas con un recorte en primer plano (por ejemplo,
+  un pasillo del refugio) ya van a 60 FPS.
+- **Se acaba el cierre al arrancar en NVIDIA antiguas** (GTX 700, 900 y 1000).
+- **Contador de FPS** (arriba a la izquierda; se quita en Option → Gráficos) y un mensaje claro si el PC no tiene
+  Vulkan 1.1.
+- **Mandos**: el juego usa el último mando que toques, y el teclado se configura desde el propio juego.
+- **Steam Deck / Linux**: el lanzador recuerda dónde instalaste el juego, ya no se mezclan idiomas y cerrar el juego
+  es instantáneo.
+- **Más HD**: los 121 objetos del inventario rehechos, fondos que faltaban, piezas de Akropolis que ya no bajan a baja
+  resolución, monstruos con su textura correcta, fondo HD tras la escena de la máquina del refugio, puerta del puente
+  de Akropolis en HD, ojos redondos del Stranger y del Brain Stinger, y la cara de Kyle sin el corte.
+- **Guardar en cualquier sitio**: ya no deja guardar en salas de jefe, las partidas rotas se arreglan solas y se puede
+  desactivar.
+- **Arreglos**: Resplandor (Flare), brillo del puente de Neo Ark, texto del epílogo del final bueno, traducciones,
+  botones que siguen a tu mando, nombres BRUTE / MOSSBACK y menú de combate en japonés.
+- **Windows y Linux / Steam Deck**; la versión de macOS de la 0.1.1 llegará más adelante.
+
+**17-12-2026 — Primera beta pública (0.1.0)**
+- **PE2Launcher** instala el juego desde tus propios discos USA y descarga el pack HD, cifrado y ligado a tus discos.
+- Windows y Linux / Steam Deck, más una versión experimental de macOS.
+- Fondos, texturas, FMV y modelos 3D en HD; texto en HD; panorámico y 60 FPS; cargas rápidas, guardar en cualquier
+  sitio y controles modernos; opciones del Remaster dentro del menú Option del juego; velocidad con L2; **F8** para
+  avisar de un fallo.
 
 **15-11-2026 — Más fluido con programas de directo, caras en HD y una tanda de arreglos de los directos**
 - **Rendimiento más fluido**, también al emitir o grabar: el renderizador Vulkan ya no espera a la gráfica en cada
@@ -436,10 +427,20 @@ Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene
 ## Preguntas frecuentes
 
 **¿Se puede descargar?**
-Todavía no. El proyecto está en desarrollo activo. Sigue este repositorio para enterarte del primer lanzamiento.
+Sí, como beta pública para Windows y Linux / Steam Deck: descárgala en
+[Releases](https://github.com/faligame/Parasite-Eve-2-HD-Remaster/releases/latest) y abre `PE2Launcher`. La versión de
+macOS de la 0.1.1 todavía no está disponible. Sigue siendo una beta: guarda a menudo y en ranuras distintas.
 
-**¿Necesitaré el juego original?**
-Sí. Necesitarás tu propia copia legal de *Parasite Eve II* para PlayStation. Nunca se distribuirán datos del juego.
+**¿Necesito el juego original?**
+Sí. Necesitas tus propios discos originales de *Parasite Eve II* (versión USA, los dos discos) en imagen .cue/.bin. El
+lanzador los comprueba y construye el juego a partir de ellos; nunca se distribuyen datos del juego.
+
+**¿Qué necesito para jugar?**
+Windows o Linux de 64 bits (SteamOS incluido) y una tarjeta gráfica con Vulkan 1.1.
+
+**¿Cómo aviso de un fallo?**
+Pulsa **F8** (o **L1 + R1 + SELECT**) en el juego, o abre un
+[issue](https://github.com/faligame/Parasite-Eve-2-HD-Remaster/issues/new/choose).
 
 **¿Es un emulador?**
 No. Es una versión nativa de PC del juego.
@@ -461,12 +462,11 @@ Este proyecto se apoya en estos proyectos y personas increíbles:
 | [Beetle PSX](https://github.com/libretro/beetle-psx-libretro) | libretro, basado en Mednafen | Referencia de precisión usada por PSXRecomp | GPL-2.0 |
 | PGXP | iCatButler | Técnica original de precisión de geometría | — |
 | FXAA | Timothy Lottes (NVIDIA) | Técnica original de antialiasing aproximado rápido | — |
-| [NVIDIA DLSS](https://developer.nvidia.com/rtx/dlss) | NVIDIA | Reconstrucción temporal DLSS 4 / DLAA | Licencia del SDK RTX de NVIDIA |
-| [AMD FidelityFX SDK](https://github.com/GPUOpen-LibrariesAndSDKs/FidelityFX-SDK) | AMD | Reconstrucción temporal FSR 3.1 | MIT |
 | [Free Controller & Key Prompts](https://thoseawesomeguys.com/prompts/) | Xelu | Iconos de botones de cada mando y del teclado | CC0 1.0 |
 | [PlayStation Specifications (psx-spx)](https://psx-spx.consoledev.net/) | Martin "nocash" Korth y colaboradores | Documentación del hardware y de los contenedores de archivos | — |
 | [Teko](https://github.com/googlefonts/teko), [Rajdhani](https://github.com/itfoundry/rajdhani), [Barlow](https://github.com/jpt/barlow), [Noto Sans JP](https://github.com/notofonts/noto-cjk) | Indian Type Foundry, Jeremy Tribby, Google y Adobe | Tipografía de los menús del Remaster | SIL OFL 1.1 |
-| [CMU Sans Serif](https://cm-unicode.sourceforge.io/) | Donald Knuth (Computer Modern), Andrey V. Panov (CM-Unicode) | Letras HD de los diálogos | SIL OFL 1.1 |
+| [Rubik](https://github.com/googlefonts/rubik), [Saira](https://github.com/Omnibus-Type/Saira), [Zen Kaku Gothic New](https://github.com/googlefonts/zen-kakugothic) | Autores de los proyectos Rubik, Saira y Zen Kaku Gothic | Texto HD de diálogos y menús | SIL OFL 1.1 |
+| [CMU Sans Serif](https://cm-unicode.sourceforge.io/) | Donald Knuth (Computer Modern), Andrey V. Panov (CM-Unicode) | Primeras letras HD de los diálogos | SIL OFL 1.1 |
 | Herramienta de sustitución de fuentes | u/Over_Transition_8907 | Idea original de las letras HD y referencia de glifos para identificar las letras del juego | — |
 | [Icono del juego](https://www.steamgriddb.com/) | Ghoulrx (SteamGridDB) | Icono del ejecutable del juego | — |
 
@@ -481,6 +481,5 @@ Pack HD Remaster y proyecto: **faligame**.
 
 Este es un proyecto fan sin ánimo de lucro y no está afiliado, respaldado ni patrocinado por Square Enix.
 *Parasite Eve*, *Parasite Eve II* y *FINAL FANTASY VII* son marcas registradas de Square Enix Co., Ltd. Todo el contenido del juego pertenece a sus respectivos propietarios.
-NVIDIA y DLSS son marcas de NVIDIA Corporation. AMD y FidelityFX son marcas de Advanced Micro Devices, Inc.
 PlayStation, Xbox, Nintendo Switch y Steam Deck son marcas de sus respectivos propietarios.
 Este repositorio no contiene ni distribuirá nunca archivos del juego, BIOS ni recursos del juego protegidos por derechos de autor.
