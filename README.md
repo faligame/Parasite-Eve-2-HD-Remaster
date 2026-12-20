@@ -22,8 +22,7 @@
 
 **Parasite Eve II HD Remaster** brings Square's 2000 survival horror classic to modern PCs.
 
-This is **not an emulator**. The original PlayStation game code has been statically recompiled into a native Windows
-executable, which lets us enhance the game from the inside: sharper 3D, stable geometry, high resolution
+It is a **native PC version** of the game, which lets us enhance it from the inside: sharper 3D, stable geometry, high resolution
 pre-rendered backgrounds and a fully remastered texture pack.
 
 This repository is the **public home of the project**: news, screenshots and progress. It does not contain source code,
@@ -72,7 +71,7 @@ builds or any game data.
   </tr>
   <tr>
     <td align="center"><img src="media/comparisons/03_menu.webp" alt="Menu: PS1 original vs HD"><br><b>Menus and HUD</b></td>
-    <td align="center"><img src="media/comparisons/04_geometry.webp" alt="Geometry: PS1 wobble vs PGXP"><br><b>Geometry (PGXP)</b></td>
+    <td align="center"><img src="media/comparisons/04_geometry.webp" alt="Geometry: PS1 wobble vs stable geometry"><br><b>Stable geometry</b></td>
   </tr>
 </table>
 
@@ -82,8 +81,7 @@ Both menus are drawn with the game's own panels, frames, font and cursor, so the
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="media/screenshots/10_extra_options.png" alt="Remaster options menu"><br><b>Remaster options</b><br>Opens from <b>Options</b> in the main menu</td>
-    <td align="center" width="50%"><img src="media/screenshots/11_saveload_states_menu.png" alt="Save states menu"><br><b>Save states</b><br><b>SELECT + R1</b> on the controller</td>
+    <td align="center"><img src="media/screenshots/10_extra_options.png" alt="Remaster options menu"><br><b>Remaster options</b><br>Opens from <b>Options</b> in the main menu</td>
   </tr>
 </table>
 
@@ -113,16 +111,16 @@ Optional 16:9 mode: the scene fills the whole screen while the HUD, text boxes a
 ## Features
 
 ### 🖥️ Native PC version
-- **Static recompilation** of the original game into a native Windows executable. No emulator required.
+- **Native PC executable** for Windows and Linux / Steam Deck.
 - **Vulkan renderer** by default, with every enhancement of the project (OpenGL is still available).
 - **High internal resolution**: the 3D scale goes from x1 to **x12** (3840×2880 internal), and the output resolution
   from 1280×720 to **5120×2880**, with presets for the **Steam Deck (1280×800)** and **ultrawide** monitors.
 - **NVIDIA DLSS 4 / DLAA** and **AMD FSR 3.1**: temporal reconstruction with native antialiasing (DLAA / FSR Native
   AA) or Quality, Balanced, Performance and Ultra Performance modes. The renderer feeds them real **motion vectors**
   for every moving polygon, so characters stay sharp with no ghosting. FSR works on any graphics card.
-- **PGXP geometry precision**: no more wobbling polygons or warping textures, and precise polygon culling so distant
+- **Geometry precision**: no more wobbling polygons or warping textures, and precise polygon culling so distant
   characters no longer lose triangles.
-- **PGXP depth buffer and crack filling**: 3D models no longer flicker or show seams between their polygons at high
+- **Depth buffer and crack filling**: 3D models no longer flicker or show seams between their polygons at high
   resolution.
 - **Flicker-free fullscreen**: borderless fullscreen that never switches the monitor's video mode, even when clicking.
 - **60 FPS gameplay** (experimental): the game logic still runs at its original 30 FPS, but the renderer builds an
@@ -189,7 +187,6 @@ Also available: **SELECT + △** keeps your BP at the maximum and **SELECT + ○
 - **Save anywhere**: **L1 + R1 + START** (or **Save game** in the Extras tab) opens the game's own save screen
   wherever you are, outside combat and events, and the save brings you back to that very spot. Western languages
   for now; the Japanese engine comes next.
-- **Save states menu** with 12 slots, a thumbnail and the date of each save (**SELECT + R1**).
 - **Single-disc experience**: both discs play as one game. When the story moves on to disc 2, or you continue a disc 2
   save from the title screen, the disc is swapped instantly and the disc change screen never appears.
 - **Exit** in the pause menu takes you back to the main menu, and the title screen has an **Exit game** option.
@@ -218,7 +215,7 @@ Also available: **SELECT + △** keeps your BP at the maximum and **SELECT + ○
 - **Readable text in the backgrounds**: signs, posters and labels that the upscaling had blurred or invented were
   redone so they read as in the original.
 - **Remastered textures** for characters, enemies, weapons, HUD and menus. Characters keep their HD textures after
-  videos, screen effects and when loading a save state.
+  videos and screen effects.
 - **HD menu font**, with its three palettes (outline, letter and core) redrawn in high resolution.
 - **Pixel-exact menu frames**: the lines of every box stay aligned with their panels at any resolution.
 - **HD dialogue lettering in all six languages**: every letter of the dialogue boxes and the speaker name tags is
@@ -243,11 +240,11 @@ Also available: **SELECT + △** keeps your BP at the maximum and **SELECT + ○
 
 | Status | Feature |
 |:---:|---|
-| ✅ | Native Windows executable (static recompilation) |
-| ✅ | High resolution rendering (3D scale up to x12, output up to 5K) and PGXP geometry precision |
+| ✅ | Native PC executable (Windows and Linux / Steam Deck) |
+| ✅ | High resolution rendering (3D scale up to x12, output up to 5K) and geometry precision |
 | ✅ | **Vulkan renderer** by default |
 | ✅ | **NVIDIA DLSS 4 / DLAA** and **AMD FSR 3.1**, with motion vectors |
-| ✅ | PGXP depth buffer and crack filling (no flickering models) |
+| ✅ | Depth buffer and crack filling (no flickering models) |
 | ✅ | Button prompts for PlayStation, Xbox, Switch, Steam Deck and keyboard |
 | ✅ | Remaster menu with Graphics, Enhancements and Extras tabs |
 | ✅ | **Save anywhere** (L1 + R1 + START or from the menu) |
@@ -263,7 +260,7 @@ Also available: **SELECT + △** keeps your BP at the maximum and **SELECT + ○
 | ✅ | Single launcher that picks the engine from the chosen language |
 | ✅ | HD textures per language (translated title screen) |
 | ✅ | **60 FPS** gameplay by polygon interpolation (experimental) |
-| ✅ | Precise polygon culling (PGXP) |
+| ✅ | Precise polygon culling |
 | ✅ | FXAA antialiasing |
 | ✅ | **Six languages**: English, Spanish, French, German, Italian and Japanese dialogues |
 | ✅ | **Japanese engine** with native menus (second executable, same folder) |
@@ -272,7 +269,6 @@ Also available: **SELECT + △** keeps your BP at the maximum and **SELECT + ○
 | 🔜 | Installer that builds the game from your own discs, so no game data is ever distributed |
 | ✅ | **Remaster options menu** with Original and HD modes |
 | ✅ | **Game boosters**: speed x4, infinite HP and MP, max BP and EXP |
-| ✅ | **Save states menu** with thumbnails |
 | ✅ | **Single-disc experience** (no disc change screen) |
 | ✅ | Faster loads on doors and camera changes |
 | ✅ | Hot reload of the HD pack and disc-named textures for artists |
@@ -322,7 +318,7 @@ Also available: **SELECT + △** keeps your BP at the maximum and **SELECT + ○
 - **New Remaster menu** in three tabs (Graphics, Enhancements, Extras) with 15 resolution presets up to 5K, including
   Steam Deck and ultrawide, a 3D scale slider up to x12 that suggests the right value for each mode, and the choice
   of upscaler.
-- **PGXP depth buffer and crack filling**: models no longer flicker or show seams at high resolution.
+- **Depth buffer and crack filling**: models no longer flicker or show seams at high resolution.
 - **Controller prompts**: the menus show the buttons of the controller you are using (PlayStation, Xbox, Switch,
   Steam Deck or keyboard), in HD, and the keyboard can be set up from the menu.
 - **Unlock every game mode** from the Extras tab, without finishing the game first.
@@ -430,7 +426,7 @@ Not yet. The project is in active development. Watch this repository to be notif
 Yes. You will need your own legal copy of *Parasite Eve II* for PlayStation. No game data will ever be distributed.
 
 **Is this an emulator?**
-No. The game code runs natively on your PC after being recompiled from the original PlayStation executable.
+No. It is a native PC version of the game.
 
 **Is the source code available?**
 Not at this time.

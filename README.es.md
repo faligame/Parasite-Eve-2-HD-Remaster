@@ -22,8 +22,7 @@
 
 **Parasite Eve II HD Remaster** trae el clásico survival horror de Square del año 2000 a los PC actuales.
 
-**No es un emulador.** El código original del juego de PlayStation se ha recompilado estáticamente en un ejecutable
-nativo de Windows, lo que permite mejorar el juego desde dentro: modelos 3D nítidos, geometría estable, fondos
+Es una **versión nativa de PC** del juego, lo que permite mejorarlo desde dentro: modelos 3D nítidos, geometría estable, fondos
 prerrenderizados en alta resolución y un pack de texturas completamente remasterizado.
 
 Este repositorio es la **casa pública del proyecto**: novedades, capturas y progreso. No contiene código fuente,
@@ -72,7 +71,7 @@ ejecutables ni datos del juego.
   </tr>
   <tr>
     <td align="center"><img src="media/comparisons/03_menu.webp" alt="Menú: PS1 original frente a HD"><br><b>Menús y HUD</b></td>
-    <td align="center"><img src="media/comparisons/04_geometry.webp" alt="Geometría: temblor de PS1 frente a PGXP"><br><b>Geometría (PGXP)</b></td>
+    <td align="center"><img src="media/comparisons/04_geometry.webp" alt="Geometría: temblor de PS1 frente a geometría estable"><br><b>Geometría estable</b></td>
   </tr>
 </table>
 
@@ -82,8 +81,7 @@ Los dos menús se dibujan con los paneles, marcos, letras y cursor del propio ju
 
 <table>
   <tr>
-    <td align="center" width="50%"><img src="media/screenshots/10_extra_options.png" alt="Menú de opciones del Remaster"><br><b>Opciones del Remaster</b><br>Se abre desde <b>Opciones</b> en el menú principal</td>
-    <td align="center" width="50%"><img src="media/screenshots/11_saveload_states_menu.png" alt="Menú de estados guardados"><br><b>Estados guardados</b><br><b>SELECT + R1</b> en el mando</td>
+    <td align="center"><img src="media/screenshots/10_extra_options.png" alt="Menú de opciones del Remaster"><br><b>Opciones del Remaster</b><br>Se abre desde <b>Opciones</b> en el menú principal</td>
   </tr>
 </table>
 
@@ -113,7 +111,7 @@ Modo 16:9 opcional: la escena ocupa toda la pantalla y el HUD, los cuadros de te
 ## Características
 
 ### 🖥️ Versión nativa para PC
-- **Recompilación estática** del juego original en un ejecutable nativo de Windows. Sin emulador.
+- **Ejecutable nativo de PC** para Windows y Linux / Steam Deck.
 - **Renderizador Vulkan** por defecto, con todas las mejoras del proyecto (OpenGL sigue disponible).
 - **Alta resolución interna**: la escala 3D va de x1 a **x12** (3840×2880 internos) y la resolución de salida de
   1280×720 a **5120×2880**, con valores preparados para **Steam Deck (1280×800)** y monitores **ultrapanorámicos**.
@@ -121,9 +119,9 @@ Modo 16:9 opcional: la escena ocupa toda la pantalla y el HUD, los cuadros de te
   de FSR) o en los modos Calidad, Equilibrado, Rendimiento y Ultra rendimiento. El renderizador les da **vectores de
   movimiento** reales de cada polígono que se mueve, así que los personajes se ven nítidos y sin estela. FSR funciona
   en cualquier tarjeta gráfica.
-- **Precisión de geometría PGXP**: se acabaron los polígonos que tiemblan y las texturas que se deforman, y un
+- **Precisión de geometría**: se acabaron los polígonos que tiemblan y las texturas que se deforman, y un
   recorte de polígonos preciso para que los personajes lejanos no pierdan triángulos.
-- **Buffer de profundidad PGXP y tapado de grietas**: los modelos 3D ya no parpadean ni muestran costuras entre sus
+- **Buffer de profundidad y tapado de grietas**: los modelos 3D ya no parpadean ni muestran costuras entre sus
   polígonos a alta resolución.
 - **Pantalla completa sin parpadeos**: pantalla completa sin bordes que nunca cambia el modo de vídeo del monitor,
   tampoco al hacer clic.
@@ -192,7 +190,6 @@ Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene
 - **Guardar en cualquier sitio**: **L1 + R1 + START** (o **Guardar partida** en la pestaña Extras) abre la pantalla
   de guardado del propio juego estés donde estés, fuera de combates y escenas, y la partida te devuelve a ese mismo
   punto. De momento en los idiomas occidentales; el motor japonés vendrá después.
-- **Menú de estados guardados** con 12 ranuras, miniatura y fecha de cada una (**SELECT + R1**).
 - **Un solo disco**: los dos discos se juegan como un único juego. Cuando la historia pasa al disco 2, o continúas
   desde el título una partida del disco 2, el disco se cambia al instante y la pantalla de cambio de disco no aparece.
 - **Salir** en el menú de pausa te devuelve al menú principal, y la pantalla de título tiene la opción **Salir del
@@ -225,7 +222,7 @@ Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene
 - **Texto legible en los fondos**: carteles, pósteres y rótulos que el reescalado había emborronado o inventado se han
   rehecho para que se lean como en el original.
 - **Texturas remasterizadas** de personajes, enemigos, armas, HUD y menús. Los personajes conservan sus texturas HD
-  después de los vídeos, de los efectos de pantalla y al cargar un estado guardado.
+  después de los vídeos y de los efectos de pantalla.
 - **Fuente de los menús en HD**, con sus tres paletas (contorno, letra y núcleo) redibujadas en alta resolución.
 - **Marcos de menú al píxel**: las líneas de cada recuadro quedan alineadas con sus paneles a cualquier resolución.
 - **Letras de los diálogos en HD en los seis idiomas**: cada letra de los cuadros de diálogo y de los carteles con el
@@ -251,11 +248,11 @@ Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene
 
 | Estado | Característica |
 |:---:|---|
-| ✅ | Ejecutable nativo de Windows (recompilación estática) |
-| ✅ | Renderizado a alta resolución (escala 3D hasta x12, salida hasta 5K) y precisión de geometría PGXP |
+| ✅ | Ejecutable nativo de PC (Windows y Linux / Steam Deck) |
+| ✅ | Renderizado a alta resolución (escala 3D hasta x12, salida hasta 5K) y precisión de geometría |
 | ✅ | **Renderizador Vulkan** por defecto |
 | ✅ | **DLSS 4 / DLAA de NVIDIA** y **FSR 3.1 de AMD**, con vectores de movimiento |
-| ✅ | Buffer de profundidad PGXP y tapado de grietas (modelos sin parpadeos) |
+| ✅ | Buffer de profundidad y tapado de grietas (modelos sin parpadeos) |
 | ✅ | Botones de PlayStation, Xbox, Switch, Steam Deck y teclado |
 | ✅ | Menú del Remaster con pestañas Gráficos, Mejoras y Extras |
 | ✅ | **Guardar en cualquier sitio** (L1 + R1 + START o desde el menú) |
@@ -271,7 +268,7 @@ Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene
 | ✅ | Un solo lanzador que elige el motor según el idioma |
 | ✅ | Texturas HD por idioma (pantalla de título traducida) |
 | ✅ | Juego a **60 FPS** por interpolación de polígonos (experimental) |
-| ✅ | Recorte de polígonos preciso (PGXP) |
+| ✅ | Recorte de polígonos preciso |
 | ✅ | Antialiasing FXAA |
 | ✅ | **Seis idiomas**: inglés, castellano, francés, alemán, italiano y diálogos en japonés |
 | ✅ | **Motor japonés** con menús nativos (segundo ejecutable, misma carpeta) |
@@ -280,7 +277,6 @@ Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene
 | 🔜 | Instalador que construye el juego desde tus propios discos, para no distribuir nunca datos del juego |
 | ✅ | **Menú de opciones del Remaster** con modos Original y HD |
 | ✅ | **Potenciadores**: velocidad x4, HP y MP infinitas, BP y EXP al máximo |
-| ✅ | **Menú de estados guardados** con miniaturas |
 | ✅ | **Un solo disco** (sin pantalla de cambio de disco) |
 | ✅ | Cargas rápidas en puertas y cambios de cámara |
 | ✅ | Recarga en caliente del pack HD y texturas con nombres del disco |
@@ -330,7 +326,7 @@ Además: **SELECT + △** mantiene los BP al máximo y **SELECT + ○** mantiene
 - **Menú del Remaster nuevo** en tres pestañas (Gráficos, Mejoras, Extras), con 15 resoluciones hasta 5K, incluidas
   Steam Deck y ultrapanorámicas, una barra de escala 3D hasta x12 que propone el valor adecuado para cada modo, y la
   elección del reescalador.
-- **Buffer de profundidad PGXP y tapado de grietas**: los modelos ya no parpadean ni muestran costuras a alta
+- **Buffer de profundidad y tapado de grietas**: los modelos ya no parpadean ni muestran costuras a alta
   resolución.
 - **Botones según el mando**: los menús muestran los botones del mando que estás usando (PlayStation, Xbox, Switch,
   Steam Deck o teclado), en HD, y el teclado se puede configurar desde el menú.
@@ -446,7 +442,7 @@ Todavía no. El proyecto está en desarrollo activo. Sigue este repositorio para
 Sí. Necesitarás tu propia copia legal de *Parasite Eve II* para PlayStation. Nunca se distribuirán datos del juego.
 
 **¿Es un emulador?**
-No. El código del juego se ejecuta de forma nativa en tu PC tras recompilarse a partir del ejecutable original de PlayStation.
+No. Es una versión nativa de PC del juego.
 
 **¿Está disponible el código fuente?**
 Por ahora no.
