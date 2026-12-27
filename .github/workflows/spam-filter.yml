@@ -1,0 +1,41 @@
+# Removes comments that ask players to paste download-and-run commands (malware spam).
+name: Spam filter
+
+on:
+  issue_comment:
+    types: [created, edited]
+  issues:
+    types: [opened, edited]
+
+permissions:
+  issues: write
+
+jobs:
+  filter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const c = context.payload.comment;
+            const item = c || context.payload.issue;
+            if (['OWNER', 'MEMBER', 'COLLABORATOR'].includes(item.author_association)) return;
+            const text = `${c ? '' : item.title}\n${item.body || ''}`.replace(/[`^]/g, '');
+            const RULES = [
+              /\b(iex|invoke-expression)\b[\s\S]{0,80}\b(irm|iwr|curl|wget|invoke-restmethod|invoke-webrequest|downloadstring|net\.webclient)\b/i,
+              /\b(irm|iwr|curl|wget|invoke-restmethod|invoke-webrequest)\b[^\n]{0,300}\|\s*(iex|invoke-expression|(sudo\s+)?(ba|z)?sh)\b/i,
+              /\b(powershell|pwsh)(\.exe)?\s[^\n]{0,120}-(e|en|enc|encodedcommand)\s+[A-Za-z0-9+\/=]{20,}/i,
+              /\bmshta(\.exe)?\s+["']?https?:/i,
+            ];
+            if (!RULES.some((r) => r.test(text))) return;
+            const repo = context.repo;
+            if (c) {
+              await github.rest.issues.deleteComment({ ...repo, comment_id: c.id });
+              core.notice(`Deleted comment ${c.id} by ${c.user.login}`);
+            } else {
+              await github.rest.issues.update({ ...repo, issue_number: item.number, state: 'closed',
+                title: '[Removed: unsafe command]',
+                body: 'Removed automatically: this report contained a command that downloads and runs a program. Never paste commands from strangers. If this was a mistake, please open a new report without the command.' });
+              core.notice(`Cleaned issue ${item.number} by ${item.user.login}`);
+            }
