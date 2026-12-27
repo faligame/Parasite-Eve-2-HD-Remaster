@@ -16,6 +16,11 @@
   <a href="README.md">🇬🇧 Read in English</a> · <a href="https://faligame.tv/proyectos/parasite-eve-2">🌐 faligame.tv</a>
 </p>
 
+> [!WARNING]
+> **Nunca te pediremos que pegues órdenes en PowerShell o en la terminal.** Unas cuentas falsas han puesto virus así en los
+> comentarios de nuestro GitHub: no les hagas caso y no ejecutes nada. Nuestras descargas están solo aquí, en nuestro
+> GitHub, y en [faligame.tv](https://faligame.tv).
+
 ---
 
 ## Sobre el proyecto
